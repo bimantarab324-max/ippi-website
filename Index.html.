@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPPI | Perlindungan Anak Indonesia</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#101010;
+ color:white;
+ line-height:1.6;
+}
+header{
+ background:#080808;
+ padding:20px;
+ text-align:center;
+ border-bottom:3px solid #c90020;
+}
+.logo{
+ width:95px;height:95px;
+ border:3px solid #c90020;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ margin:auto;
+ font-size:30px;
+ font-weight:bold;
+ color:#ff263f;
+}
+h1{color:#ff263f;margin-bottom:0}
+nav{
+ background:#1c1c1c;
+ padding:12px;
+ text-align:center;
+ position:sticky;top:0;
+}
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:8px;
+ font-size:14px;
+}
+section{
+ padding:30px 20px;
+ max-width:850px;
+ margin:auto;
+}
+h2{color:#ff263f}
+.hero{
+ text-align:center;
+ padding:55px 20px;
+ background:linear-gradient(140deg,#250008,#101010);
+}
+.hero h2{font-size:30px}
+.card{
+ background:#1c1c1c;
+ border-left:4px solid #c90020;
+ padding:18px;
+ border-radius:8px;
+ margin:15px 0;
+}
+.btn{
+ display:inline-block;
+ background:#c90020;
+ color:white;
+ padding:12px 20px;
+ text-decoration:none;
+ border-radius:5px;
+ margin-top:10px;
+}
+footer{
+ text-align:center;
+ background:#080808;
+ padding:25px;
+ color:#aaa;
+ font-size:13px;
+}
+.notice{
+ background:#302300;
+ border-left:4px solid #e5a900;
+ padding:15px;
+ border-radius:5px;
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">IPPI</div>
+ <h1>IPPI INDONESIA</h1>
+ <p>Perlindungan Anak dan Perempuan</p>
+</header>
+
+<nav>
+ <a href="#beranda">Beranda</a>
+ <a href="#tentang">Tentang</a>
+ <a href="#program">Program</a>
+ <a href="#lapor">Pelaporan</a>
+</nav>
+
+<div class="hero" id="beranda">
+ <h2>Bersama Melindungi Generasi</h2>
+ <p>Membangun lingkungan yang aman bagi anak dan perempuan.</p>
+ <a class="btn" href="#tentang">Kenali IPPI</a>
+</div>
+
+<section id="tentang">
+ <h2>Tentang IPPI</h2>
+ <div class="card">
+  <p>IPPI (Instansi Pembekukan Pedofil Indonesia) merupakan organisasi independen yang berfokus pada edukasi, pencegahan eksploitasi seksual anak, serta peningkatan kesadaran masyarakat terhadap perlindungan anak.</p>
+ </div>
+
+ <h2>Visi</h2>
+ <p>Mewujudkan lingkungan yang aman, nyaman, dan bebas dari eksploitasi serta kekerasan terhadap anak.</p>
+
+ <h2>Misi</h2>
+ <ul>
+  <li>Meningkatkan edukasi perlindungan anak.</li>
+  <li>Mengajak masyarakat berani melaporkan dugaan kejahatan.</li>
+  <li>Menyebarkan informasi pencegahan.</li>
+  <li>Mendukung korban agar memperoleh bantuan yang tepat.</li>
+ </ul>
+</section>
+
+<section id="program">
+ <h2>Program IPPI</h2>
+ <div class="card">
+  <h3>Edukasi Digital</h3>
+  <p>Meningkatkan pemahaman tentang keamanan internet dan perlindungan anak.</p>
+ </div>
+ <div class="card">
+  <h3>Kampanye Perlindungan Anak</h3>
+  <p>Mengajak masyarakat ikut menciptakan lingkungan yang aman.</p>
+ </div>
+ <div class="card">
+  <h3>Pendampingan Informasi</h3>
+  <p>Mengarahkan masyarakat untuk memperoleh bantuan dari pihak yang berwenang.</p>
+ </div>
+</section>
+
+<section id="lapor">
+ <h2>Menemukan Dugaan Kasus?</h2>
+ <div class="card">
+  <p>Jika menemukan dugaan eksploitasi atau kekerasan terhadap anak:</p>
+  <ul>
+   <li>Jangan menyebarkan identitas atau foto korban.</li>
+   <li>Jangan menghadapi atau menginterogasi terduga pelaku sendiri.</li>
+   <li>Simpan informasi secara aman dan laporkan kepada pihak berwenang.</li>
+  </ul>
+  <a class="btn" href="https://patrolisiber.id/">Patroli Siber</a>
+  <a class="btn" href="https://www.kemenpppa.go.id/">KemenPPPA</a>
+ </div>
+</section>
+
+<section>
+ <div class="notice">
+  <strong>Informasi penting:</strong>
+  IPPI merupakan organisasi independen, bukan lembaga kepolisian atau instansi pemerintah. IPPI tidak memiliki kewenangan untuk menangkap, menggeledah, atau menginterogasi seseorang.
+ </div>
+</section>
+
+<footer>
+ <h3>IPPI INDONESIA</h3>
+ <p>Perlindungan Anak adalah Tanggung Jawab Bersama.</p>
+ <p>© 2026 IPPI Indonesia</p>
+</footer>
+
+</body>
+</html>
